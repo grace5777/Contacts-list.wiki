@@ -1,0 +1,1 @@
+I want the contact list to come in with 200 contacts that look like actual contacts, I had a placeholder in the main menu just to test how all the contacts could be printed. I have started by creating a list of first names, last names and street names. They will be randomly given to contacts so each contact is unique and looks real. 
