@@ -1,0 +1,1 @@
+I had an issue of my menu wasn't loading and I didn't know why, I tried many ways of making it work. Like making sure it was running in the main.py and changing around my initial 200 contacts with silent = true. But nothing worked, until I updated the python extension and everything worked the way I wanted it to. 
