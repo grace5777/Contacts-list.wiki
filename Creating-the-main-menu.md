@@ -6,4 +6,3 @@ I was very confused on how to start this project, I had been working on just fig
 5. See all the contacts 
 6. To exit 
 
-I have done the main page and their basic functions but I will be adding in more to make it better.
