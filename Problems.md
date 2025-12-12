@@ -1,3 +1,5 @@
 I had an issue of my menu wasn't loading and I didn't know why, I tried many ways of making it work. Like making sure it was running in the main.py and changing around my initial 200 contacts with silent = true. But nothing worked, until I updated the python extension and everything worked the way I wanted it to. 
 
+Unfortunately I ran into the issue of my code wouldn't run and the only time it does run is when silent = true is taken out, so the 200 contact added messages still appear. 
+
 I also had a few issues when creating the contact.py which I forgot to update into my GitHub. I struggled to understand how to make everything work the way I wanted it to and I spent a lot of time trying out random things and then eventually mushing them together, this is why I didn't add it to my GitHub as it was very random and confusing. 
